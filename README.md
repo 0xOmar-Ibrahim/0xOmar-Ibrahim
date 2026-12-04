@@ -131,8 +131,6 @@ I teach what I test. **HisnByte** is my Arabic-first offensive-security channel:
 <a href="https://www.youtube.com/@HisnByte"><img src="https://img.shields.io/badge/Watch_on_YouTube-@HisnByte-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch HisnByte on YouTube" /></a>
 <a href="https://www.instagram.com/hisnbyte/"><img src="https://img.shields.io/badge/Instagram-@hisnbyte-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="HisnByte on Instagram" /></a>
 
-**Featured Short:** [Path Traversal — how `../` climbs to the server's secret files](https://www.youtube.com/shorts/idWu72ur1ug)
-
 <br/>
 
 <!-- ============================== TOOLKIT ============================== -->
