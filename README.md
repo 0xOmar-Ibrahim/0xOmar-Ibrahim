@@ -11,6 +11,7 @@
 
 <a href="https://0xomar-ibrahim.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0xomar--ibrahim.github.io-42E8C5?style=flat&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/0x4fmar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.youtube.com/@HisnByte"><img src="https://img.shields.io/badge/YouTube-HisnByte-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube HisnByte" /></a>
 <a href="mailto:omarforsec@gmail.com"><img src="https://img.shields.io/badge/Email-omarforsec@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=0xOmar-Ibrahim&style=flat&color=087F8C&label=PROFILE+VIEWS" alt="Profile views" />
 
@@ -20,6 +21,7 @@
 <a href="#about">About</a> &nbsp;·&nbsp;
 <a href="#highlights">Highlights</a> &nbsp;·&nbsp;
 <a href="#projects">Projects</a> &nbsp;·&nbsp;
+<a href="#channel">Channel</a> &nbsp;·&nbsp;
 <a href="#toolkit">Toolkit</a> &nbsp;·&nbsp;
 <a href="#experience">Experience</a> &nbsp;·&nbsp;
 <a href="#education">Education</a>
@@ -112,6 +114,24 @@ I focus on how web applications and systems behave under adversarial conditions.
 | [**Ordova**](https://ordova.tech) | Code-analysis platform that runs untrusted code in a hardened sandbox: per-job isolation, no network, resource limits, and gVisor between the container and the host kernel. | Docker · gVisor |
 | [**Morse-Code**](https://github.com/0xOmar-Ibrahim/Morse-Code) | Text-to-Morse converter in pure x86-64 MASM on the Win32 console API — practice for reverse engineering. | x86-64 Assembly |
 | [**Write-ups**](https://0xomar-ibrahim.github.io/Portfolio/) | Walkthroughs of TryHackMe and Hack The Box labs, published on my portfolio. | Markdown |
+
+<br/>
+
+<!-- ============================== CHANNEL ============================== -->
+<a id="channel"></a>
+
+## 📺 HisnByte — حصن بايت
+
+I teach what I test. **HisnByte** is my Arabic-first offensive-security channel: short videos in Egyptian Arabic that show how an attacker sees a system, then how to fix it.
+
+- Every attack ends with the fix.
+- Demos only in my own lab, intentionally vulnerable apps or retired machines — never a live target.
+- Technical terms stay in English, so viewers learn the words they will use at work.
+
+<a href="https://www.youtube.com/@HisnByte"><img src="https://img.shields.io/badge/Watch_on_YouTube-@HisnByte-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch HisnByte on YouTube" /></a>
+<a href="https://www.instagram.com/hisnbyte/"><img src="https://img.shields.io/badge/Instagram-@hisnbyte-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="HisnByte on Instagram" /></a>
+
+**Featured Short:** [Path Traversal — how `../` climbs to the server's secret files](https://www.youtube.com/shorts/idWu72ur1ug)
 
 <br/>
 
@@ -258,6 +278,7 @@ I focus on how web applications and systems behave under adversarial conditions.
 
 <a href="https://0xomar-ibrahim.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-42E8C5?style=flat&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/0x4fmar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.youtube.com/@HisnByte"><img src="https://img.shields.io/badge/YouTube-HisnByte-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube HisnByte" /></a>
 <a href="mailto:omarforsec@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:087F8C,50:101B35,100:080B16&height=110&section=footer" width="100%" alt="Footer" />
