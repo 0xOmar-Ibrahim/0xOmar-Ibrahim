@@ -4,14 +4,14 @@
 <img src="banner.svg" width="100%" alt="Omar Ibrahim - Junior Penetration Tester" />
 
 <a href="https://github.com/0xOmar-Ibrahim">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1000&color=42E8C5&center=true&vCenter=true&width=720&lines=I+study+systems+to+understand+how+they+fail.;Web+Application+Security+%7C+Manual+Testing;Vulnerability+Research+%7C+Security+Automation;IoT+%26+Embedded+Security" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1000&color=42E8C5&center=true&vCenter=true&width=720&lines=I+study+systems+to+understand+how+they+fail.;Web+Application+Security+%7C+Manual+Testing;Vulnerability+Research+%7C+Responsible+Disclosure;Offensive+Security+Tooling+in+Python" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
+<a href="https://0xomar-ibrahim.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0xomar--ibrahim.github.io-42E8C5?style=flat&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/0x4fmar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:omarforsec@gmail.com"><img src="https://img.shields.io/badge/Email-omarforsec@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/0xOmar-Ibrahim"><img src="https://img.shields.io/badge/GitHub-0xOmar--Ibrahim-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
 <img src="https://komarev.com/ghpvc/?username=0xOmar-Ibrahim&style=flat&color=087F8C&label=PROFILE+VIEWS" alt="Profile views" />
 
 <br/><br/>
@@ -19,11 +19,10 @@
 <sub>
 <a href="#about">About</a> &nbsp;·&nbsp;
 <a href="#highlights">Highlights</a> &nbsp;·&nbsp;
+<a href="#projects">Projects</a> &nbsp;·&nbsp;
 <a href="#toolkit">Toolkit</a> &nbsp;·&nbsp;
-<a href="#focus">Focus</a> &nbsp;·&nbsp;
 <a href="#experience">Experience</a> &nbsp;·&nbsp;
-<a href="#education">Education</a> &nbsp;·&nbsp;
-<a href="#stats">Stats</a>
+<a href="#education">Education</a>
 </sub>
 
 </div>
@@ -35,24 +34,24 @@
 
 ## 👤 About
 
-I'm **Omar Ibrahim**, an Information Technology student and Junior Penetration Tester based in **Cairo, Egypt**.
+I'm **Omar Ibrahim**, an Information Technology student and **Junior Penetration Tester** based in **Cairo, Egypt**.
 
-My work centers on how applications, networks, and systems behave under adversarial conditions. I find weaknesses through **manual testing**, **vulnerability research**, and **systematic attack-surface analysis**, and I validate findings myself rather than relying solely on automated scanners.
+I focus on how web applications and systems behave under adversarial conditions. I find weaknesses through **manual testing**, **vulnerability research** and **systematic attack-surface analysis**, and I validate every finding myself instead of trusting scanner output.
 
-> *The goal: understand systems deeply enough to find the weaknesses automated tools overlook.*
+> *The goal: understand systems deeply enough to find the weaknesses automated tools overlook — and explain them clearly enough that they get fixed.*
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 **🌐 Web Application Security**
-<br/><sub>Access control, authentication, injection, and business logic vulnerabilities.</sub>
+<br/><sub>Access control, authentication, injection and business-logic flaws.</sub>
 
 </td>
 <td width="50%" valign="top">
 
 **⚔️ Offensive Security**
-<br/><sub>Reconnaissance, enumeration, exploitation, and privilege escalation.</sub>
+<br/><sub>Reconnaissance, enumeration, exploitation and privilege escalation.</sub>
 
 </td>
 </tr>
@@ -60,21 +59,13 @@ My work centers on how applications, networks, and systems behave under adversar
 <td valign="top">
 
 **🔬 Vulnerability Research**
-<br/><sub>Discovering, validating, documenting, and responsibly disclosing flaws.</sub>
+<br/><sub>Discovering, validating, documenting and responsibly disclosing flaws.</sub>
 
 </td>
 <td valign="top">
 
-**🛠️ Security Engineering**
-<br/><sub>Python automation, low-level programming, and technical tooling.</sub>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-**📡 IoT & Embedded Security**
-<br/><sub>Hardware authentication, communication protocols, and embedded systems.</sub>
+**🛠️ Security Tooling**
+<br/><sub>Python automation for recon and testing; low-level C and x86-64 assembly.</sub>
 
 </td>
 </tr>
@@ -89,9 +80,9 @@ My work centers on how applications, networks, and systems behave under adversar
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/TryHackMe-Top_8%25-087F8C?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe Top 8%" />
-<img src="https://img.shields.io/badge/HITU_IEEE_CTF-4th_Place-1C75BC?style=for-the-badge" alt="HITU IEEE CTF 4th place" />
-<img src="https://img.shields.io/badge/National_Ranking-3rd_in_Egypt-9B7B36?style=for-the-badge" alt="3rd in Egypt" />
+<img src="https://img.shields.io/badge/Hack_The_Box-Skilled-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" alt="Hack The Box Skilled" />
+<img src="https://img.shields.io/badge/TryHackMe-Top_7%25-087F8C?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe Top 7%" />
+<img src="https://img.shields.io/badge/Hawaii_Cyber_CTF-%239_Global-1C75BC?style=for-the-badge" alt="Hawaii Cyber CTF #9" />
 
 </div>
 
@@ -99,11 +90,28 @@ My work centers on how applications, networks, and systems behave under adversar
 
 | | Achievement |
 |:-:|:--|
-| 🎯 | **TryHackMe** — Ranked in the top 8% globally; hands-on experience in web exploitation, network enumeration, and privilege escalation. |
-| 🥇 | **HITU IEEE CTF** — 4th place, competing individually against teams of 3–5 participants. |
-| 🐞 | **Vulnerability Research** — Discovered and demonstrated an IDOR on a production website exposing sensitive data without authorization. |
-| 📝 | **Professional Reporting** — Findings documented with reproduction steps, impact analysis, and remediation recommendations. |
-| 🎓 | **NTI** — Completed Penetration Testing & Application Security training. |
+| 🐞 | **Responsible disclosure (Feb 2025)** — Found an IDOR on a live production website that exposed personal data (national ID numbers, names and photos) without authorization, and reported it with reproduction steps, impact analysis and remediation guidance. |
+| 🟢 | **Hack The Box** — "Skilled" rank (Level 33). |
+| 🎯 | **TryHackMe** — Top 7% globally, 70+ rooms: web exploitation, network enumeration, privilege escalation. |
+| 🌺 | **Hawaii Cyber CTF** (powered by Hack The Box) — #9 globally. |
+| 🥇 | **IEEE Pwn3rx0 CTF (HITU)** — 4th place, competing solo against teams of 3–5. |
+| 🎓 | **NTI** — Penetration Testing & Application Security training. |
+
+<br/>
+
+<!-- ============================== PROJECTS ============================== -->
+<a id="projects"></a>
+
+## 📂 Featured Projects
+
+| Project | What it is | Stack |
+|:--|:--|:--|
+| [**Vantage**](https://github.com/0xOmar-Ibrahim/Vantage) | Scope-enforcing bug bounty orchestrator: `recon → rank → hunt → validate → report`, with a hard scope gate in code, a pre-submission gate, automatic evidence redaction and CVSS-scored reports. 225 passing tests. | Python · asyncio · SQLite |
+| [**Hexicon**](https://github.com/0xOmar-Ibrahim/Hexicon) | The open lexicon of security: 564 curated resources and 1,200+ exploited-CVE pages ranked by EPSS, synced weekly from CISA KEV, NVD and FIRST, in 5 languages. [Live site](https://hexicon-murex.vercel.app) | JavaScript · GitHub Actions |
+| [**SubToolKit**](https://github.com/0xOmar-Ibrahim/SubToolKit) | Subdomain recon: crt.sh, HackerTarget, Wayback Machine, Google dorking and threaded DNS brute force, with dedup, live-host checks and per-source tagging. | Python · dnspython |
+| [**Ordova**](https://ordova.tech) | Code-analysis platform that runs untrusted code in a hardened sandbox: per-job isolation, no network, resource limits, and gVisor between the container and the host kernel. | Docker · gVisor |
+| [**Morse-Code**](https://github.com/0xOmar-Ibrahim/Morse-Code) | Text-to-Morse converter in pure x86-64 MASM on the Win32 console API — practice for reverse engineering. | x86-64 Assembly |
+| [**Write-ups**](https://0xomar-ibrahim.github.io/Portfolio/) | Walkthroughs of TryHackMe and Hack The Box labs, published on my portfolio. | Markdown |
 
 <br/>
 
@@ -121,12 +129,14 @@ My work centers on how applications, networks, and systems behave under adversar
 ![Nmap](https://img.shields.io/badge/Nmap-101B35?style=flat-square&logoColor=42E8C5)
 ![Metasploit](https://img.shields.io/badge/Metasploit-101B35?style=flat-square&logoColor=42E8C5)
 ![SQLmap](https://img.shields.io/badge/SQLmap-101B35?style=flat-square&logoColor=42E8C5)
+![FFUF](https://img.shields.io/badge/FFUF-101B35?style=flat-square&logoColor=42E8C5)
+![Gobuster](https://img.shields.io/badge/Gobuster-101B35?style=flat-square&logoColor=42E8C5)
+![Hashcat](https://img.shields.io/badge/Hashcat-101B35?style=flat-square&logoColor=42E8C5)
+![John the Ripper](https://img.shields.io/badge/John_the_Ripper-101B35?style=flat-square&logoColor=42E8C5)
+![Hydra](https://img.shields.io/badge/Hydra-101B35?style=flat-square&logoColor=42E8C5)
 ![Wireshark](https://img.shields.io/badge/Wireshark-101B35?style=flat-square&logo=wireshark&logoColor=42E8C5)
 ![Nessus](https://img.shields.io/badge/Nessus-101B35?style=flat-square&logoColor=42E8C5)
 ![OpenVAS](https://img.shields.io/badge/OpenVAS-101B35?style=flat-square&logoColor=42E8C5)
-![FFUF](https://img.shields.io/badge/FFUF-101B35?style=flat-square&logoColor=42E8C5)
-![Gobuster](https://img.shields.io/badge/Gobuster-101B35?style=flat-square&logoColor=42E8C5)
-![IDA Pro](https://img.shields.io/badge/IDA_Pro-101B35?style=flat-square&logoColor=42E8C5)
 
 </td>
 </tr>
@@ -148,24 +158,13 @@ My work centers on how applications, networks, and systems behave under adversar
 <td valign="top"><b>Systems & Platforms</b></td>
 <td>
 
-![Linux](https://img.shields.io/badge/Linux-101B35?style=flat-square&logo=linux&logoColor=42E8C5)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-101B35?style=flat-square&logo=kalilinux&logoColor=42E8C5)
+![Parrot OS](https://img.shields.io/badge/Parrot_OS-101B35?style=flat-square&logo=parrotsecurity&logoColor=42E8C5)
+![Linux](https://img.shields.io/badge/Linux-101B35?style=flat-square&logo=linux&logoColor=42E8C5)
 ![Windows](https://img.shields.io/badge/Windows-101B35?style=flat-square&logo=windows&logoColor=42E8C5)
+![Docker](https://img.shields.io/badge/Docker_&_gVisor-101B35?style=flat-square&logo=docker&logoColor=42E8C5)
 ![Git](https://img.shields.io/badge/Git-101B35?style=flat-square&logo=git&logoColor=42E8C5)
-![GitHub](https://img.shields.io/badge/GitHub-101B35?style=flat-square&logo=github&logoColor=42E8C5)
-![MySQL](https://img.shields.io/badge/MySQL-101B35?style=flat-square&logo=mysql&logoColor=42E8C5)
-![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-101B35?style=flat-square&logo=oracle&logoColor=42E8C5)
-
-</td>
-</tr>
-<tr>
-<td valign="top"><b>Embedded & IoT</b></td>
-<td>
-
-![ESP32](https://img.shields.io/badge/ESP32-101B35?style=flat-square&logo=espressif&logoColor=42E8C5)
-![ESP8266](https://img.shields.io/badge/ESP8266-101B35?style=flat-square&logo=espressif&logoColor=42E8C5)
-![RFID](https://img.shields.io/badge/RFID_Systems-101B35?style=flat-square&logoColor=42E8C5)
-![Flutter](https://img.shields.io/badge/Flutter-101B35?style=flat-square&logo=flutter&logoColor=42E8C5)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-101B35?style=flat-square&logo=githubactions&logoColor=42E8C5)
 
 </td>
 </tr>
@@ -174,19 +173,17 @@ My work centers on how applications, networks, and systems behave under adversar
 <br/>
 
 <!-- ============================== FOCUS ============================== -->
-<a id="focus"></a>
 
 ## 🎯 Security Focus
 
-| Domain | Areas of Interest |
+| Domain | Areas |
 |:--|:--|
 | **Web Security** | SQL Injection · XSS · SSRF · IDOR |
 | **Access Control** | Broken Access Control · Authentication & Authorization |
 | **API Security** | API Enumeration · Authorization Testing · Logic Flaws |
-| **Network Security** | Network Discovery · Service Enumeration |
-| **Linux Security** | Privilege Escalation · System Enumeration |
-| **Vulnerability Research** | Discovery · Validation · Responsible Disclosure |
-| **IoT Security** | RFID Authentication · Embedded Communication |
+| **Recon & OSINT** | Subdomain Enumeration · Service Discovery · Attack-Surface Mapping |
+| **Linux & Windows** | Privilege Escalation · System Enumeration |
+| **Reverse Engineering** | x86-64 Assembly · Calling Conventions · Static Analysis |
 
 <br/>
 
@@ -195,28 +192,18 @@ My work centers on how applications, networks, and systems behave under adversar
 
 ## 💼 Experience
 
-### Penetration Testing & Application Security Trainee — *NTI*
+### Penetration Testing & Application Security Trainee — *National Telecommunication Institute (NTI)*
 <sub>📅 August 2026 – September 2026</sub>
 
-- Conducted manual and automated vulnerability assessments.
-- Practiced web application security testing and WordPress hardening.
-- Worked with vulnerability assessment methodologies.
-- Gained practical exposure to threat hunting and log analysis.
+- Performed vulnerability assessments and web application penetration tests following OWASP methodology.
+- Hardened WordPress and web-server baselines; carried out cloud security auditing.
+- Practised log analysis and threat hunting.
 
-### Python Developer Intern — *CodeAlpha*
-<sub>📅 October 2025 – November 2025</sub>
+### Independent Security Researcher — *Self-directed*
+<sub>📅 2025 – Present</sub>
 
-- Developed Python automation scripts.
-- Worked with regular expressions, file operations, and structured data.
-- Improved error handling and application logic.
-
-### Embedded Software Developer — *LABstar*
-<sub>📅 August 2023 – June 2025</sub>
-
-- Implemented Role-Based Access Control (RBAC) and least-privilege principles.
-- Developed RFID authentication and time-limited access authorization.
-- Worked with ESP32-based IoT communication.
-- Built SQL-backed industrial management systems with audit trails.
+- Discovered and responsibly disclosed a critical IDOR exposing personal data on a live production website.
+- Build and publish offensive-security tooling (Vantage, SubToolKit) and lab write-ups.
 
 <br/>
 
@@ -231,10 +218,10 @@ My work centers on how applications, networks, and systems behave under adversar
 
 **Education**
 
-- **B.Tech, Information Technology**
+- **B.Sc., Information Technology**
   <br/><sub>New Cairo Technological University · Expected 2029</sub>
-- **High School Diploma, Embedded Systems & AI**
-  <br/><sub>MICA · June 2025 · Ranked 3rd nationally in Egypt</sub>
+- **Diploma, Embedded Systems & AI**
+  <br/><sub>MICA · June 2025 · <b>Ranked 3rd nationally in Egypt</b></sub>
 
 </td>
 <td width="50%" valign="top">
@@ -243,6 +230,7 @@ My work centers on how applications, networks, and systems behave under adversar
 
 - IBM Cybersecurity Analyst Professional Certificate
 - IBM Ethical Hacking with OpenVAS & Metasploit
+- NTI Penetration Testing & Application Security
 - Oracle Database Programming with SQL
 
 </td>
@@ -253,26 +241,9 @@ My work centers on how applications, networks, and systems behave under adversar
 
 <!-- ============================== CURRENTLY ============================== -->
 
-## 🔭 Currently Exploring
+## 🔭 Currently Learning
 
-`Advanced Web Pentesting` &nbsp; `API Security & Business Logic` &nbsp; `Active Directory Enumeration & Exploitation` &nbsp; `Python Offensive Automation` &nbsp; `AI-assisted Security Testing` &nbsp; `IoT & Embedded Security`
-
-<br/>
-
-<!-- ============================== STATS ============================== -->
-<a id="stats"></a>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<br/>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=0xOmar-Ibrahim&theme=dark&hide_border=true&background=080B16&ring=42E8C5&fire=087F8C&currStreakLabel=42E8C5&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" alt="Streak stats" />
-
-<br/>
-
-</div>
+`Active Directory Attacks` &nbsp; `Pivoting & Tunnelling` &nbsp; `API Security & Business Logic` &nbsp; `Python Offensive Automation`
 
 <br/>
 
@@ -283,8 +254,9 @@ My work centers on how applications, networks, and systems behave under adversar
 
 <sub>`0x4FMR`</sub>
 
-<br/>
+<br/><br/>
 
+<a href="https://0xomar-ibrahim.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-42E8C5?style=flat&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/0x4fmar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:omarforsec@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 
